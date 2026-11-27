@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="430" viewBox="0 0 1200 430"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Chekhov's Skills — 面向 AI Agent 的可复用技能与自动化核验仓库</title>
+  <desc id="desc">包含四大证据驱动型 SKILL.md 模块与零依赖 Python 核验工具：api-quality-check、llm-benchmark-analyst、hss-research-writing-skill-pack 与 vps-deal-advisor。</desc>
+
+  <rect width="1200" height="430" rx="22" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Top Left: Identity & Value -->
+  <g id="hero-identity">
+    <rect x="56" y="34" width="380" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="74" cy="48" r="4.5" fill="#0284c7"/>
+    <text x="88" y="53" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="16" font-weight="600">AI AGENT 技能仓库 · 4 大实战模块</text>
+
+    <text x="56" y="110" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Chekhov&#39;s Skills</text>
+
+    <text x="56" y="146" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20">面向 AI 编程与研究工作流的证据优先型 SKILL.md 规范、跨运行时适配包与零依赖核验脚本。</text>
+  </g>
+
+  <!-- Top Right: Runtime Portability Box -->
+  <g id="runtime-contract">
+    <rect x="784" y="30" width="360" height="126" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="804" y="56" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="16" font-weight="600">多运行时便携入口</text>
+    <text x="804" y="84" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">SKILL.md · AGENTS.md · CLAUDE.md</text>
+    <text x="804" y="110" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">CONVENTIONS.md · PORTABLE_PROMPT</text>
+    <text x="804" y="138" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Codex · Claude Code · AGY · Gemini · Aider</text>
+  </g>
+
+  <line x1="56" y1="172" x2="1144" y2="172" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Bottom Grid: 4 Skill Modules -->
+  <!-- Card 1: api-quality-check -->
+  <g id="card-api-quality-check">
+    <rect x="56" y="190" width="532" height="98" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="56" y="206" width="4" height="66" rx="2" fill="#0284c7"/>
+    <text x="76" y="222" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">api-quality-check/</text>
+    <rect x="394" y="203" width="178" height="24" rx="12" fill="#e0f2fe"/>
+    <text x="483" y="220" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">LT-lite · B3IT-lite</text>
+    <text x="76" y="249" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18">编码模型 API 能力冒烟测试、基线建立与模型漂移检测</text>
+    <text x="76" y="273" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">scripts/api_quality_check.py · run_batch_checks.sh · daily</text>
+  </g>
+
+  <!-- Card 2: llm-benchmark-analyst -->
+  <g id="card-llm-benchmark-analyst">
+    <rect x="612" y="190" width="532" height="98" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="612" y="206" width="4" height="66" rx="2" fill="#7c3aed"/>
+    <text x="632" y="222" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">llm-benchmark-analyst/</text>
+    <rect x="948" y="203" width="180" height="24" rx="12" fill="#ede9fe"/>
+    <text x="1038" y="220" text-anchor="middle" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="16" font-weight="600">10 大核心评测维度</text>
+    <text x="632" y="249" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18">受控评测集检索、同代锚点/前代对比与数据缺陷内联警告</text>
+    <text x="632" y="273" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">SKILL.md · AGENTS.md · CLAUDE.md · PORTABLE_PROMPT.md</text>
+  </g>
+
+  <!-- Card 3: hss-research-writing-skill-pack -->
+  <g id="card-hss-research-writing">
+    <rect x="56" y="302" width="532" height="98" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="56" y="318" width="4" height="66" rx="2" fill="#d97706"/>
+    <text x="76" y="334" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">hss-research-writing-skill-pack/</text>
+    <rect x="424" y="315" width="148" height="24" rx="12" fill="#fef3c7"/>
+    <text x="498" y="332" text-anchor="middle" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="16" font-weight="600">10 套模板 · 4 轮审计</text>
+    <text x="76" y="361" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18">人文社科材料台账、证据矩阵、论证地图与去 AI 腔学术写作</text>
+    <text x="76" y="385" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">core/hss-research-writing/SKILL.md · packages/{codex,aider}</text>
+  </g>
+
+  <!-- Card 4: vps-deal-advisor -->
+  <g id="card-vps-deal-advisor">
+    <rect x="612" y="302" width="532" height="98" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="612" y="318" width="4" height="66" rx="2" fill="#059669"/>
+    <text x="632" y="334" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">vps-deal-advisor/</text>
+    <rect x="948" y="315" width="180" height="24" rx="12" fill="#d1fae5"/>
+    <text x="1038" y="332" text-anchor="middle" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="16" font-weight="600">本机直连探测 · 零依赖</text>
+    <text x="632" y="361" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18">海外 VPS 大促采集、分省运营商回程丢包核验与直连延迟复刻</text>
+    <text x="632" y="385" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">scripts/fetch_tg_channel.py · query_pickmyvps.py · direct_probe.py</text>
+  </g>
+</svg>
