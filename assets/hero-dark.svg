@@ -1,76 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="430" viewBox="0 0 1200 430"
+     width="1200" height="456" viewBox="0 0 1200 456"
      role="img" aria-labelledby="title desc">
   <title id="title">Chekhov's Skills — Portable AI Agent Skill Repository</title>
   <desc id="desc">Four evidence-first SKILL.md modules and zero-dependency Python verification toolkits: api-quality-check, llm-benchmark-analyst, hss-research-writing-skill-pack, and vps-deal-advisor.</desc>
 
-  <rect width="1200" height="430" rx="22" fill="#0b0f17"/>
-  <rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect width="1200" height="456" rx="22" fill="#0b0f17"/>
+  <rect x="1" y="1" width="1198" height="454" rx="21" fill="none" stroke="#1e293b" stroke-width="2"/>
 
-  <!-- Top Left: Identity & Value -->
+  <!-- Top Left: Identity & Value (strictly within x=48..696) -->
   <g id="hero-identity">
-    <rect x="56" y="34" width="424" height="28" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1"/>
-    <circle cx="74" cy="48" r="4.5" fill="#38bdf8"/>
-    <text x="88" y="53" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">AGENT SKILL REPOSITORY · 4 PRODUCTION MODULES</text>
+    <rect x="48" y="30" width="250" height="28" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+    <circle cx="66" cy="44" r="4.5" fill="#38bdf8"/>
+    <text x="80" y="48.5" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">AGENT SKILL REPO · 4 MODULES</text>
 
-    <text x="56" y="110" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Chekhov&#39;s Skills</text>
+    <text x="48" y="106" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.6">Chekhov&#39;s Skills</text>
 
-    <text x="56" y="146" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20">Evidence-first SKILL.md playbooks, multi-runtime adapters, and zero-dependency Python verifiers.</text>
+    <text x="48" y="138" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5">Evidence-first SKILL.md specs &amp; multi-runtime adapters</text>
+    <text x="48" y="162" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5">with zero-dependency Python verification scripts.</text>
   </g>
 
-  <!-- Top Right: Runtime Portability Box -->
+  <!-- Top Right: Runtime Portability Box (x=728..1152, width=424) -->
   <g id="runtime-contract">
-    <rect x="784" y="30" width="360" height="126" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
-    <text x="804" y="56" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">PORTABLE ENTRYPOINTS</text>
-    <text x="804" y="84" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">SKILL.md · AGENTS.md · CLAUDE.md</text>
-    <text x="804" y="110" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">CONVENTIONS.md · PORTABLE_PROMPT</text>
-    <text x="804" y="138" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Codex · Claude Code · AGY · Gemini · Aider</text>
+    <rect x="728" y="30" width="424" height="136" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="750" y="57" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">PORTABLE ENTRYPOINTS</text>
+    <text x="750" y="86" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600">SKILL.md · AGENTS.md · CLAUDE.md</text>
+    <text x="750" y="112" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">CONVENTIONS.md · PORTABLE_PROMPT</text>
+    <text x="750" y="142" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Codex · Claude Code · AGY · Gemini · Aider</text>
   </g>
 
-  <line x1="56" y1="172" x2="1144" y2="172" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="48" y1="186" x2="1152" y2="186" stroke="#1e293b" stroke-width="1.5"/>
 
-  <!-- Bottom Grid: 4 Skill Modules -->
+  <!-- Bottom Grid: 4 Skill Modules (540x106 cards, x=48..588 & x=612..1152) -->
   <!-- Card 1: api-quality-check -->
   <g id="card-api-quality-check">
-    <rect x="56" y="190" width="532" height="98" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="56" y="206" width="4" height="66" rx="2" fill="#38bdf8"/>
-    <text x="76" y="222" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">api-quality-check/</text>
-    <rect x="394" y="203" width="178" height="24" rx="12" fill="#0c2d48"/>
-    <text x="483" y="220" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">LT-lite · B3IT-lite</text>
-    <text x="76" y="249" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18">Headless coding-API capability smoke tests &amp; drift detection</text>
-    <text x="76" y="273" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">scripts/api_quality_check.py · run_batch_checks.sh · daily</text>
+    <rect x="48" y="206" width="540" height="106" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="48" y="222" width="4" height="74" rx="2" fill="#38bdf8"/>
+    <text x="68" y="238" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">api-quality-check/</text>
+    <rect x="394" y="219" width="176" height="24" rx="12" fill="#0c2d48"/>
+    <text x="482" y="235" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">LT-lite · B3IT-lite</text>
+    <text x="68" y="268" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">Coding-API smoke tests &amp; baseline drift detection</text>
+    <text x="68" y="294" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">api_quality_check.py · run_batch · run_daily</text>
   </g>
 
   <!-- Card 2: llm-benchmark-analyst -->
   <g id="card-llm-benchmark-analyst">
-    <rect x="612" y="190" width="532" height="98" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="612" y="206" width="4" height="66" rx="2" fill="#a78bfa"/>
-    <text x="632" y="222" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">llm-benchmark-analyst/</text>
-    <rect x="948" y="203" width="180" height="24" rx="12" fill="#2e1065"/>
-    <text x="1038" y="220" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">10 Core Dimensions</text>
-    <text x="632" y="249" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18">Fixed-universe LLM benchmark analysis with defect warnings</text>
-    <text x="632" y="273" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">SKILL.md · AGENTS.md · CLAUDE.md · PORTABLE_PROMPT.md</text>
+    <rect x="612" y="206" width="540" height="106" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="612" y="222" width="4" height="74" rx="2" fill="#a78bfa"/>
+    <text x="632" y="238" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">llm-benchmark-analyst/</text>
+    <rect x="958" y="219" width="176" height="24" rx="12" fill="#2e1065"/>
+    <text x="1046" y="235" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">10 Core Dimensions</text>
+    <text x="632" y="268" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">Fixed-universe LLM benchmarks &amp; defect warnings</text>
+    <text x="632" y="294" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">SKILL.md · AGENTS.md · CLAUDE.md · PORTABLE</text>
   </g>
 
   <!-- Card 3: hss-research-writing-skill-pack -->
   <g id="card-hss-research-writing">
-    <rect x="56" y="302" width="532" height="98" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="56" y="318" width="4" height="66" rx="2" fill="#fbbf24"/>
-    <text x="76" y="334" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">hss-research-writing-skill-pack/</text>
-    <rect x="424" y="315" width="148" height="24" rx="12" fill="#451a03"/>
-    <text x="498" y="332" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">10 Templates</text>
-    <text x="76" y="361" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18">Ledger-to-argument academic workbench &amp; 4-pass citation audit</text>
-    <text x="76" y="385" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">core/hss-research-writing/SKILL.md · packages/{codex,aider}</text>
+    <rect x="48" y="328" width="540" height="106" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="48" y="344" width="4" height="74" rx="2" fill="#fbbf24"/>
+    <text x="68" y="360" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">hss-research-writing-skill-pack/</text>
+    <rect x="430" y="341" width="140" height="24" rx="12" fill="#451a03"/>
+    <text x="500" y="357" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">10 Templates</text>
+    <text x="68" y="390" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">File-backed academic workbench &amp; 4-pass audit</text>
+    <text x="68" y="416" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">core/SKILL.md · packages/{codex,aider} · .skill</text>
   </g>
 
   <!-- Card 4: vps-deal-advisor -->
   <g id="card-vps-deal-advisor">
-    <rect x="612" y="302" width="532" height="98" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
-    <rect x="612" y="318" width="4" height="66" rx="2" fill="#34d399"/>
-    <text x="632" y="334" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">vps-deal-advisor/</text>
-    <rect x="948" y="315" width="180" height="24" rx="12" fill="#064e3b"/>
-    <text x="1038" y="332" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">Direct Probe · 0-Dep</text>
-    <text x="632" y="361" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18">Province-ISP route &amp; 24h loss verification, TG deals &amp; probing</text>
-    <text x="632" y="385" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">scripts/fetch_tg_channel.py · query_pickmyvps.py · direct_probe.py</text>
+    <rect x="612" y="328" width="540" height="106" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="612" y="344" width="4" height="74" rx="2" fill="#34d399"/>
+    <text x="632" y="360" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">vps-deal-advisor/</text>
+    <rect x="958" y="341" width="176" height="24" rx="12" fill="#064e3b"/>
+    <text x="1046" y="357" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">Direct Probe · 0-Dep</text>
+    <text x="632" y="390" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">Province-ISP route/loss check &amp; direct RTT probe</text>
+    <text x="632" y="416" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">fetch_tg · query_pickmyvps · direct_probe</text>
   </g>
 </svg>
